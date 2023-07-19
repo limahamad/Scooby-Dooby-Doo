@@ -18,18 +18,24 @@ Join us on this exciting journey as we push the boundaries of robotics and artif
 
 Mr Scooby utilizes the YOLOv8 (You Only Look Once) object detection algorithm with a custom dataset. YOLOv8 is a state-of-the-art real-time object detection algorithm known for its speed and accuracy.
 
-Data collection : The dataset used for training consisted of more the 2  thousands pictures collected from multiple sources and was manually labeled using Roboflow, a popular tool for data annotation and management.
+Data Collection and Labeling: The dataset used for training consisted of more the 2  thousands pictures collected from multiple sources and was manually labeled using Roboflow, a popular tool for data annotation and management.
 
 ![roboflowSumo](https://github.com/limahamad/Scooby-Dooby-Doo/assets/88988140/46dc980b-8e4d-47a0-b1eb-dd5ed4259e93)
-
-
 
 Training:
 
 The YOLOv8 model was used for training.The training produced best.pt file, the best weights recorded during training:   
 To train yolov8 on a custom dataset follow this notebook : [https://colab.research.google.com/drive/1aE4f8ClewPzLjwffYJvBN6yPZzmcAEal#scrollTo=5L29HzHwATSB](https://colab.research.google.com/drive/1aE4f8ClewPzLjwffYJvBN6yPZzmcAEal?usp=sharing)https://colab.research.google.com/drive/1aE4f8ClewPzLjwffYJvBN6yPZzmcAEal?usp=sharing
 
-![d981509d-1d5d-4468-a911-42296be3deef](https://github.com/limahamad/Scooby-Dooby-Doo/assets/88988140/65813285-aa03-49df-942f-413c68e84fc3) ![0e3f733a-3203-4b57-b1be-8a4c607a4652](https://github.com/limahamad/Scooby-Dooby-Doo/assets/88988140/1d7bec39-3229-4092-bc67-d5bb60efaec0)
+Sumo Robot proceeds to determine the object's center position. Using mathematical calculations, the angle between the forward direction of the Sumo Robot and the detected object is accurately measured.
+By analyzing the relative positions of the object and the robot, the precise direction of movement is determined. This directional information is then visually represented on the captured picture or image.
+
+
+2. Reinforcement learning (RL):
+   our Sumo Robot employs reinforcement learning (RL) techniques to enhance its performance. Reinforcement learning involves training an agent (the Sumo Robot) to make sequential decisions in an environment(the arena) to maximize rewards. By receiving feedback in the form of rewards or penalties based on its actions, The robot learnt optimal strategies for pushing opponents out of the ring. This stage includes :
+
+   a) Simulated environment The Unity game engine provides a powerful platform for creating virtual environments and simulations. In this project, Unity environment was utilized to create a simulated Sumo environment for training the sumo robot using a combination of Unity's built-in physics engine, custom scripts, as it is difficult to train the robot in the real world.
+[screen-capture (12).webm](https://github.com/limahamad/Scooby-Dooby-Doo/assets/88988140/6c0857ef-b27d-4b88-8193-e7dd912c9306)
 
 
 
