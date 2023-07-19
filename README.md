@@ -22,6 +22,14 @@ Data collection : The dataset used for training consisted of more the 2  thousan
 
 ![roboflowSumo](https://github.com/limahamad/Scooby-Dooby-Doo/assets/88988140/019a4852-810b-4d6a-bd81-cca7191760ff)
 
+Training:
+
+The YOLOv8 model was used for training.The training produced best.pt file, the best weights recorded during training:   
+To train yolov8 on a custom dataset follow this notebook : [https://colab.research.google.com/drive/1aE4f8ClewPzLjwffYJvBN6yPZzmcAEal#scrollTo=5L29HzHwATSB](https://colab.research.google.com/drive/1aE4f8ClewPzLjwffYJvBN6yPZzmcAEal?usp=sharing)https://colab.research.google.com/drive/1aE4f8ClewPzLjwffYJvBN6yPZzmcAEal?usp=sharing
+
+
+
+
 
 
 
