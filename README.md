@@ -30,6 +30,9 @@ Training:
 The YOLOv8 model was used for training.The training produced best.pt file, the best weights recorded during training:   
 To train yolov8 on a custom dataset follow this notebook : [https://colab.research.google.com/drive/1aE4f8ClewPzLjwffYJvBN6yPZzmcAEal#scrollTo=5L29HzHwATSB](https://colab.research.google.com/drive/1aE4f8ClewPzLjwffYJvBN6yPZzmcAEal?usp=sharing)https://colab.research.google.com/drive/1aE4f8ClewPzLjwffYJvBN6yPZzmcAEal?usp=sharing
 
+![sumoDetect](https://github.com/limahamad/Scooby-Dooby-Doo/assets/88988140/948605f9-7bc6-4c66-bdbc-1f83c869c358)
+
+
 
 
 
