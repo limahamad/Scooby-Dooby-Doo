@@ -35,9 +35,10 @@ By analyzing the relative positions of the object and the robot, the precise dir
    our Sumo Robot employs reinforcement learning (RL) techniques to enhance its performance. Reinforcement learning involves training an agent (the Sumo Robot) to make sequential decisions in an environment(the arena) to maximize rewards. By receiving feedback in the form of rewards or penalties based on its actions, The robot learnt optimal strategies for pushing opponents out of the ring. This stage includes :
 
    a) Simulated environment The Unity game engine provides a powerful platform for creating virtual environments and simulations. In this project, Unity environment was utilized to create a simulated Sumo environment for training the sumo robot using a combination of Unity's built-in physics engine, custom scripts, as it is difficult to train the robot in the real world.
-[screen-capture (12).webm](https://github.com/limahamad/Scooby-Dooby-Doo/assets/88988140/6c0857ef-b27d-4b88-8193-e7dd912c9306)
 
 
+
+![Screenshot 2023-06-30 203417](https://github.com/limahamad/Scooby-Dooby-Doo/assets/88988140/7e0f7b79-ec3a-422e-af48-e35a0fb08d2f)
 
 
 
