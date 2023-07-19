@@ -20,7 +20,6 @@ Mr Scooby utilizes the YOLOv8 (You Only Look Once) object detection algorithm wi
 
 Data collection : The dataset used for training consisted of more the 2  thousands pictures collected from multiple sources and was manually labeled using Roboflow, a popular tool for data annotation and management.
 
-![sumoDetect4](https://github.com/limahamad/Scooby-Dooby-Doo/assets/88988140/75dbd2bd-3ceb-415e-bab5-5719c9d79812)
 
 ![sumoDetect3](https://github.com/limahamad/SUMO2023/assets/88988140/1dbf66fa-a9cf-4a11-b79f-605d940b1ca5)
 
