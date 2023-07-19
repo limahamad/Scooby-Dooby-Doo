@@ -16,6 +16,14 @@ Join us on this exciting journey as we push the boundaries of robotics and artif
 //Software 
 1. Object Detection :
 
+Our Sumo Robot utilizes the YOLOv8 (You Only Look Once) object detection algorithm with a custom dataset. YOLOv8 is a state-of-the-art real-time object detection algorithm known for its speed and accuracy.
+
+Data collection : The dataset used for training consisted of more the 2  thousands pictures collected from multiple sources and was manually labeled using Roboflow, a popular tool for data annotation and management.
+
+![roboflowSumo](https://github.com/limahamad/Scooby-Dooby-Doo/assets/88988140/019a4852-810b-4d6a-bd81-cca7191760ff)
+
+
+
 
 
 
